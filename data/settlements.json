@@ -4113,10 +4113,7 @@
   "claim_urls": {
    "claimdepot": "https://hhdatasettlement.com/form/claim"
   },
-  "class_period": {
-   "end": "2027-02-16",
-   "start": "2025-09-16"
-  },
+  "class_period": "unknown",
   "company": "Heritage Holdings",
   "deadline": "2027-02-16",
   "first_seen": "2026-12-24",
@@ -4347,6 +4344,32 @@
   "who_qualifies": "People whose information was involved in the data incident"
  },
  {
+  "claim_on_other_domain": false,
+  "claim_url": "https://www.rmcwdataincident.com/camp-et-al-v-restaurant-claim-form-login/",
+  "claim_urls": {
+   "claimdepot": "https://www.rmcwdataincident.com/camp-et-al-v-restaurant-claim-form-login/"
+  },
+  "class_period": "unknown",
+  "company": "Restaurant Management Co. of Wichita",
+  "deadline": "2027-02-25",
+  "first_seen": "2026-12-24",
+  "id": "503a18a944d0",
+  "kind": "breach",
+  "last_verified": "2026-12-24",
+  "name": "Restaurant Management Co. of Wichita Data Breach Settlement",
+  "notice_id_required": "yes",
+  "official_site": "https://www.rmcwdataincident.com/",
+  "payout": "Up to $3,500 plus credit monitoring",
+  "payout_max": 3500.0,
+  "proof_required": "varies",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/rmcw-data-incident"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "People whose information was involved in the data incident"
+ },
+ {
   "claim_on_other_domain": true,
   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/vaughn_v_gmfsllcandnewrez_claimform/new?form-version=1&fr-wizard-page=section-1",
   "claim_urls": {
@@ -4442,7 +4465,7 @@
   "id": "1486382ede44",
   "kind": "buyers",
   "last_verified": "2026-12-24",
-  "name": "No Proof: Generic Prescription Drug Price-Fixing Settlements",
+  "name": "Generic Prescription Drug Price-Fixing Settlements",
   "notice_id_required": "unknown",
   "official_site": "https://aggenericdrugsclaims.com/",
   "payout": "Varies",
@@ -5305,6 +5328,35 @@
  },
  {
   "claim_on_other_domain": false,
+  "claim_url": "unknown",
+  "claim_urls": {},
+  "class_period": {
+   "end": "2020-05-12",
+   "start": "2005-01-01"
+  },
+  "company": "State of California",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "1cb0741f0e74",
+  "kind": "account",
+  "last_verified": "2026-12-24",
+  "name": "California Gambling Control Commission $43.3M Fees Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "unknown",
+  "payout": "Pro rata share",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/gambling-fee-settlement"
+  ],
+  "states": [
+   "CA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
+  "claim_on_other_domain": false,
   "claim_url": "https://camblysettlementadministration.com/",
   "claim_urls": {
    "claimdepot": "https://camblysettlementadministration.com/"
@@ -5333,6 +5385,37 @@
   ],
   "url_disagreement": false,
   "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://epoasettlementcclui.com/",
+  "claim_urls": {
+   "claimdepot": "https://epoasettlementcclui.com/"
+  },
+  "class_period": {
+   "end": "2026-11-02",
+   "start": "2023-01-01"
+  },
+  "company": "Ceva Contract Logistics U.S",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "d9b9054124ee",
+  "kind": "employees",
+  "last_verified": "2026-12-24",
+  "name": "Ceva Contract Logistics $414,000 Job Posting Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://epoasettlementcclui.com/",
+  "payout": "$1,174.13",
+  "payout_max": 1174.13,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/epoa-settlement-cclui"
+  ],
+  "states": [
+   "WA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "Current or former workers or applicants"
  },
  {
   "claim_on_other_domain": false,
@@ -5419,6 +5502,35 @@
  },
  {
   "claim_on_other_domain": false,
+  "claim_url": "unknown",
+  "claim_urls": {},
+  "class_period": {
+   "end": "2025-07-14",
+   "start": "2013-12-18"
+  },
+  "company": "Interactive Brokers",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "f24fb64b8b2f",
+  "kind": "investors",
+  "last_verified": "2026-12-24",
+  "name": "Interactive Brokers $5M Securities settlement",
+  "notice_id_required": "unknown",
+  "official_site": "unknown",
+  "payout": "Varies",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/interactive-brokers-settlement"
+  ],
+  "states": [
+   "US"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "People who held or traded the securities"
+ },
+ {
+  "claim_on_other_domain": false,
   "claim_url": "https://cooperoverdraftsettlement.com/",
   "claim_urls": {
    "claimdepot": "https://cooperoverdraftsettlement.com/"
@@ -5474,6 +5586,35 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "People who bought the product or service"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://www.moneysourcetcpaclassaction.com/",
+  "claim_urls": {
+   "claimdepot": "https://www.moneysourcetcpaclassaction.com/"
+  },
+  "class_period": {
+   "end": "2025-05-07",
+   "start": "2019-02-06"
+  },
+  "company": "Money Source",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "7ca2761946a8",
+  "kind": "texts_calls",
+  "last_verified": "2026-12-24",
+  "name": "The Money Source Inc. $1.5M TCPA settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.moneysourcetcpaclassaction.com/",
+  "payout": "Up to $286 per call (estimated)",
+  "payout_max": 286.0,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/money-source-tcpa-class-action"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "People who received the calls or texts"
  },
  {
   "claim_on_other_domain": false,

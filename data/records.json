@@ -1582,7 +1582,7 @@
   "first_seen": "2026-12-24",
   "kind": "buyers",
   "last_verified": "2026-12-24",
-  "name": "No Proof: Generic Prescription Drug Price-Fixing Settlements",
+  "name": "Generic Prescription Drug Price-Fixing Settlements",
   "notice_id_required": "unknown",
   "official_site": "https://aggenericdrugsclaims.com/",
   "payout": "Varies",
@@ -2753,6 +2753,30 @@
   "states": "unknown",
   "who_qualifies": "Customers, account holders or people who were charged"
  },
+ "https://www.claimdepot.com/settlements/epoa-settlement-cclui": {
+  "claim_url": "https://epoasettlementcclui.com/",
+  "class_period": {
+   "end": "2026-11-02",
+   "start": "2023-01-01"
+  },
+  "company": "Ceva Contract Logistics U.S",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "kind": "employees",
+  "last_verified": "2026-12-24",
+  "name": "Ceva Contract Logistics $414,000 Job Posting Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://epoasettlementcclui.com/",
+  "payout": "$1,174.13",
+  "payout_max": 1174.13,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/epoa-settlement-cclui",
+  "states": [
+   "WA"
+  ],
+  "who_qualifies": "Current or former workers or applicants"
+ },
  "https://www.claimdepot.com/settlements/epoa-settlement-tui": {
   "claim_url": "https://epoasettlementtui.com/form/payment",
   "class_period": {
@@ -2996,6 +3020,30 @@
   "source_url": "https://www.claimdepot.com/settlements/ftac-ii-stockholder-settlement",
   "states": "unknown",
   "who_qualifies": "People who held or traded the securities"
+ },
+ "https://www.claimdepot.com/settlements/gambling-fee-settlement": {
+  "claim_url": "unknown",
+  "class_period": {
+   "end": "2020-05-12",
+   "start": "2005-01-01"
+  },
+  "company": "State of California",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "kind": "account",
+  "last_verified": "2026-12-24",
+  "name": "California Gambling Control Commission $43.3M Fees Settlement",
+  "notice_id_required": "unknown",
+  "official_site": null,
+  "payout": "Pro rata share",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/gambling-fee-settlement",
+  "states": [
+   "CA"
+  ],
+  "who_qualifies": "Customers, account holders or people who were charged"
  },
  "https://www.claimdepot.com/settlements/gateway-data-incident-settlement": {
   "claim_url": "https://gatewaydataincidentsettlement.com/form/claim",
@@ -3517,6 +3565,30 @@
    "US"
   ],
   "who_qualifies": "People whose information was involved in the data incident"
+ },
+ "https://www.claimdepot.com/settlements/interactive-brokers-settlement": {
+  "claim_url": "unknown",
+  "class_period": {
+   "end": "2025-07-14",
+   "start": "2013-12-18"
+  },
+  "company": "Interactive Brokers",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "kind": "investors",
+  "last_verified": "2026-12-24",
+  "name": "Interactive Brokers $5M Securities settlement",
+  "notice_id_required": "unknown",
+  "official_site": null,
+  "payout": "Varies",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/interactive-brokers-settlement",
+  "states": [
+   "US"
+  ],
+  "who_qualifies": "People who held or traded the securities"
  },
  "https://www.claimdepot.com/settlements/international-coffee-settlement": {
   "claim_url": "https://internationalcoffeesettlement.com/form/claim",
@@ -4061,6 +4133,28 @@
   "source_url": "https://www.claimdepot.com/settlements/ml-retirement-account-litigation",
   "states": "unknown",
   "who_qualifies": "Current or former workers or applicants"
+ },
+ "https://www.claimdepot.com/settlements/money-source-tcpa-class-action": {
+  "claim_url": "https://www.moneysourcetcpaclassaction.com/",
+  "class_period": {
+   "end": "2025-05-07",
+   "start": "2019-02-06"
+  },
+  "company": "Money Source",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "kind": "texts_calls",
+  "last_verified": "2026-12-24",
+  "name": "The Money Source Inc. $1.5M TCPA settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.moneysourcetcpaclassaction.com/",
+  "payout": "Up to $286 per call (estimated)",
+  "payout_max": 286.0,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/money-source-tcpa-class-action",
+  "states": "unknown",
+  "who_qualifies": "People who received the calls or texts"
  },
  "https://www.claimdepot.com/settlements/mosquito-squad-tcpa-settlement": {
   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/lenorowitz_v_mosquitosquad_claimform/new?form-version=1&fr-wizard-page=section-1",
@@ -4702,6 +4796,25 @@
   "states": [
    "US"
   ],
+  "who_qualifies": "People whose information was involved in the data incident"
+ },
+ "https://www.claimdepot.com/settlements/rmcw-data-incident": {
+  "claim_url": "https://www.rmcwdataincident.com/camp-et-al-v-restaurant-claim-form-login/",
+  "class_period": "unknown",
+  "company": "Restaurant Management Co. of Wichita",
+  "deadline": "2027-02-25",
+  "first_seen": "2026-12-24",
+  "kind": "breach",
+  "last_verified": "2026-12-24",
+  "name": "Restaurant Management Co. of Wichita Data Breach Settlement",
+  "notice_id_required": "yes",
+  "official_site": "https://www.rmcwdataincident.com/",
+  "payout": "Up to $3,500 plus credit monitoring",
+  "payout_max": 3500.0,
+  "proof_required": "varies",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/rmcw-data-incident",
+  "states": "unknown",
   "who_qualifies": "People whose information was involved in the data incident"
  },
  "https://www.claimdepot.com/settlements/roseland-data-settlement": {
