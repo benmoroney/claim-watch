@@ -55,12 +55,17 @@ test("a breach needs a notice to be likely", () => {
   assert.equal(match(b, p({ breaches: [{ name: "Mixbook" }] })).level, "likely");
 });
 
-test("a breach found by email is likely only when the year fits", () => {
-  const b = (period) => s({ kind: "breach", states: ["US"], class_period: period });
-  const found = p({ breaches: [{ name: "MixBook", year: 2023, via: "email" }] });
-  assert.equal(match(b({ start: "2023-05-01", end: "2023-06-01" }), found).level, "likely");
-  assert.equal(match(b({ start: "2018-05-01", end: "2018-06-01" }), found).level, "maybe");
-  assert.equal(match(b("unknown"), found).level, "maybe");
+test("a breach found by email is only ever maybe", () => {
+  const b = s({ kind: "breach", states: ["US"], class_period: { start: "2023-05-01", end: "2023-06-01" } });
+  const m = match(b, p({ breaches: [{ name: "MixBook", year: 2023, via: "email" }] }));
+  assert.equal(m.level, "maybe");
+  assert.match(m.doubts[0], /same breach/);
+});
+
+test("a breach at a similarly named company does not match", () => {
+  const h = s({ name: "Heritage Holdings Data Breach settlement", company: "Heritage Holdings", kind: "breach" });
+  assert.ok(!leakMatch({ name: "HeritageFoundation", domain: "heritage.org" }, h));
+  assert.ok(leakMatch({ name: "HeritageHoldings" }, h));
 });
 
 test("breach list names are cleaned up", () => {

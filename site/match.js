@@ -54,12 +54,17 @@ export function list(items) {
 const year = (iso) => Number(iso.slice(0, 4));
 const known = (v) => v && v !== "unknown";
 
-/** Breach lists run names together and add years, as in "ManchesterAirportsGroup" or "Doordash-2026". */
+const LEGAL = new Set(["the", "inc", "llc", "lp", "ltd", "corp", "corporation", "co", "company", "na", "pllc", "pc"]);
+const squeeze = (text) => words(text).filter((w) => !LEGAL.has(w)).join("");
+
+/**
+ * The whole company name must match, so the Heritage Foundation breach never points to Heritage Holdings.
+ * Breach lists run names together and add years, as in "Doordash-2026".
+ */
 export function leakMatch(leak, settlement) {
-  const name = leak.name.replace(/[-_ ]?(?:19|20)\d\d$/, "");
-  const site = (leak.domain || "").replace(/^www\./, "").split(".")[0];
-  return [name, name.replace(/([a-z])([A-Z0-9])/g, "$1 $2"), site.length > 3 ? site : ""]
-    .some((n) => n && nameMatch(n, settlement) === "full");
+  const names = [leak.name.replace(/[-_ ]?(?:19|20)\d\d$/, ""), (leak.domain || "").replace(/^www\./, "").split(".")[0]].map(squeeze);
+  const theirs = [settlement.company, commonName(settlement)].map((n) => squeeze(n.replace(/\b(?:data (?:breach|incident)|privacy)\b.*$/i, "")));
+  return names.some((n) => n.length > 3 && theirs.includes(n));
 }
 
 /** True when the person typed more than the maker, such as "Hyundai Sonata". */
@@ -92,16 +97,9 @@ export function match(settlement, profile) {
   }
   if (leak) {
     why.push(`Your email was in the ${leak.name} breach${leak.year ? ` of ${leak.year}` : ""}.`);
-    const period = settlement.class_period;
-    if (!breach) {
-      raise("maybe");
-      doubts.push("This settlement is not described as a data breach.");
-    } else if (leak.year && known(period) && leak.year >= year(period.start) - 1 && leak.year <= year(period.end) + 1) {
-      raise("likely");
-    } else {
-      raise("maybe");
-      doubts.push("Check that it is about the same breach.");
-    }
+    // A breach list cannot show that it is the same breach, so this alone is never a likely match.
+    raise("maybe");
+    doubts.push(breach ? "Check that it is about the same breach. People it covers were usually sent a notice." : "This settlement is not described as a data breach.");
   }
   if (used.length) {
     const inTime = used.find((c) => !datesClash(c, settlement.class_period));

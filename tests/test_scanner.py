@@ -24,6 +24,9 @@ class Facts(unittest.TestCase):
         self.assertIsNone(facts.parse_date("Spring 2027"))
         self.assertIsNone(facts.parse_date("02/31/2027"))
 
+    def test_filing_window_is_not_a_class_period(self):
+        self.assertEqual(facts.class_period("from Sept. 16, 2025 to Feb. 16, 2099"), "unknown")
+
     def test_states(self):
         self.assertEqual(facts.states("residents of the United States"), ["US"])
         self.assertEqual(facts.states("purchased in California, New York, or Washington"), ["CA", "NY", "WA"])

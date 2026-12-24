@@ -47,7 +47,7 @@ def class_period(text):
     match = re.search(rf"({DATE})\s*(?:,\s*)?(?:to|and|through|until|-|\u2013|\u2014)\s*(?:and including\s+)?({DATE})", text or "", re.I)
     if match:
         start, end = parse_date(match.group(1)), parse_date(match.group(2))
-        if start and end and start <= end:
+        if start and end and start <= end <= date.today().isoformat():  # a future end is a filing window, not a class period
             return {"start": start, "end": end}
     return UNKNOWN
 
