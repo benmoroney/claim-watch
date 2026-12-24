@@ -5419,6 +5419,35 @@
  },
  {
   "claim_on_other_domain": false,
+  "claim_url": "https://www.nycdoordashsettlement.com/form/claim/?lang=en",
+  "claim_urls": {
+   "claimdepot": "https://www.nycdoordashsettlement.com/form/claim/?lang=en"
+  },
+  "class_period": {
+   "end": "2026-06-28",
+   "start": "2022-04-22"
+  },
+  "company": "DoorDash",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "aba18bda4278",
+  "kind": "unknown",
+  "last_verified": "2026-12-24",
+  "name": "DoorDash $131.5 Million NYC Delivery Worker Settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://www.nycdoordashsettlement.com/",
+  "payout": "Varies",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/nyc-door-dash-settlement"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "unknown"
+ },
+ {
+  "claim_on_other_domain": false,
   "claim_url": "https://dratasettlement.com/electronic-payment-election.html",
   "claim_urls": {
    "claimdepot": "https://dratasettlement.com/electronic-payment-election.html"
@@ -5586,6 +5615,65 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "People who bought the product or service"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://subscribe.rollingstone.com/krivin-rs",
+  "claim_urls": {
+   "claimdepot": "https://subscribe.rollingstone.com/krivin-rs"
+  },
+  "class_period": "unknown",
+  "company": "Penske Media",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "25045249663c",
+  "kind": "buyers",
+  "last_verified": "2026-12-24",
+  "name": "Rolling Stone Lifetime Subscription settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://subscribe.rollingstone.com/rs-settlement",
+  "payout": "Print delivery for lifetime and/or two years RollingStone.com access",
+  "payout_max": null,
+  "proof_required": "no",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/rs-subscriber-settlement"
+  ],
+  "states": [
+   "US"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "People who bought the product or service"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://settlementsphi.com/",
+  "claim_urls": {
+   "claimdepot": "https://settlementsphi.com/"
+  },
+  "class_period": {
+   "end": "2026-03-10",
+   "start": "2022-09-09"
+  },
+  "company": "Swire Pacific Holdings",
+  "deadline": "unknown",
+  "first_seen": "2026-12-24",
+  "id": "47ba8e291a14",
+  "kind": "employees",
+  "last_verified": "2026-12-24",
+  "name": "Swire Coca-Cola $2 Million Labor settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://settlementsphi.com/",
+  "payout": "$672.54 (estimated)",
+  "payout_max": 672.54,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/settlement-sphi-wa"
+  ],
+  "states": [
+   "WA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "Current or former workers or applicants"
  },
  {
   "claim_on_other_domain": false,
