@@ -211,7 +211,7 @@ def company(title, case=""):
 
 def short_name(title):
     title = re.sub(r"\s+class action (?:lawsuit )?settlement\b", " settlement", title or "", flags=re.I)
-    return title.strip()[:140]
+    return re.sub(r"^No Proof:\s*", "", title, flags=re.I).strip()[:140]
 
 
 def clean_url(url):

@@ -140,6 +140,13 @@ class Merge(unittest.TestCase):
         self.assertEqual(len(out), 1)
         self.assertTrue(out[0]["url_disagreement"])
 
+    def test_same_defendant_and_deadline_merges_and_flags_sites(self):
+        a = record(name="$8.9M Krave kratom settlement", company="Ashlynn", claim_url="https://krave.com/x", official_site="https://krave.com/")
+        b = record(source="claimdepot", source_url="https://c/1", name="Krave & 7-OH Kratom $13.15 Million settlement", company="Ashlynn",
+                   claim_url="https://portal.azurewebsites.net/claims", official_site=None)
+        out = merge.build([a, b], "2026-12-23")
+        self.assertEqual((len(out), out[0]["url_disagreement"]), (1, True))
+
     def test_similar_names_with_other_deadlines_stay_apart(self):
         other = record(source="claimdepot", source_url="https://c/1", deadline="2027-09-09",
                        claim_url="https://other.com/x", official_site="https://other.com/")

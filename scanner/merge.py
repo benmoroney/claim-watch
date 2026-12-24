@@ -36,6 +36,13 @@ def _similar(a, b):
     return bool(left and right) and SequenceMatcher(None, left, right).ratio() >= 0.88
 
 
+def _same_case(a, b):
+    """The same defendant and a shared word in the title, for sources that name one case differently."""
+    if UNKNOWN in (a["company"], b["company"]) or a["company"].lower() != b["company"].lower():
+        return False
+    return bool(set(_tokens(a).split()) & set(_tokens(b).split()))
+
+
 def _same_deadline(a, b):
     return a["deadline"] == b["deadline"] and a["deadline"] != UNKNOWN
 
@@ -47,7 +54,7 @@ def group(records):
         hits = [g for g in groups if g["keys"] & keys]
         if not hits:
             hits = [g for g in groups if any(r["source"] != record["source"] and _same_deadline(r, record)
-                                             and _similar(r, record) for r in g["records"])][:1]
+                                             and (_similar(r, record) or _same_case(r, record)) for r in g["records"])][:1]
         target = hits[0] if hits else {"keys": set(), "records": []}
         if not hits:
             groups.append(target)

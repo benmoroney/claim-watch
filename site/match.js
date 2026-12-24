@@ -41,7 +41,7 @@ export function nameMatch(typed, settlement) {
 
 /** The name people know. Court papers often name a parent company or a person instead. */
 export function commonName(s) {
-  const title = s.name.replace(/^\$[\d.,]+\s?(?:[MBK]\b|million|billion)?\s*/i, "").replace(/\s*\$[\d.,]+\s?(?:[MBK]\b|million|billion)?/i, "").replace(/\s+settlement$/i, "");
+  const title = s.name.replace(/\$[\d.,]+\s?(?:[MBK]\b|million|billion)?/gi, " ").replace(/\s+/g, " ").replace(/\s*settlements?\s*$/i, "").trim();
   if (!known(s.company)) return title;
   const inTitle = new Set(words(s.name));
   return words(s.company).some((w) => !["the", "and", "of", "inc", "llc"].includes(w) && inTitle.has(w)) && s.company.length < 45 ? s.company : title;

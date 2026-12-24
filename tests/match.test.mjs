@@ -24,6 +24,8 @@ test("names made of common words, and common names", () => {
   assert.equal(nameMatch("Bank of America", boa), "full");
   assert.equal(nameMatch("bank", boa), "");
   assert.equal(commonName(boa), "Bank of America NA");
+  assert.equal(commonName(s({ name: "Glenn Beck Cruise $1M settlement", company: "Mercury One" })), "Glenn Beck Cruise");
+  assert.equal(commonName(s({ name: "PragerU $2.5 Million Video Privacy settlement", company: "unknown" })), "PragerU Video Privacy");
   assert.equal(commonName(s({ name: "High 5 Casino Virtual Coin Purchase settlement", company: "PTT" })), "High 5 Casino Virtual Coin Purchase");
 });
 
