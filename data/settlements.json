@@ -3902,6 +3902,7 @@
   "claim_on_other_domain": false,
   "claim_url": "https://www.kravekratomsettlement.com/claims_filing.html",
   "claim_urls": {
+   "claimdepot": "https://rg2-claims-portal-krave-review.azurewebsites.net/claims/direct",
    "topclassactions": "https://www.kravekratomsettlement.com/claims_filing.html"
   },
   "class_period": {
@@ -3915,16 +3916,19 @@
   "kind": "buyers",
   "last_verified": "2026-12-24",
   "name": "$8.9M Krave kratom settlement",
-  "notice_id_required": "unknown",
+  "notice_id_required": "varies",
   "official_site": "https://www.kravekratomsettlement.com/index.html",
   "payout": "Up to $1,000",
   "payout_max": 1000.0,
-  "proof_required": "yes",
+  "proof_required": "varies",
   "source_urls": [
-   "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/"
+   "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/",
+   "https://www.claimdepot.com/settlements/krave-kratom-settlement"
   ],
-  "states": "unknown",
-  "url_disagreement": false,
+  "states": [
+   "US"
+  ],
+  "url_disagreement": true,
   "who_qualifies": "People who bought the product or service"
  },
  {
@@ -3955,37 +3959,6 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "Customers, account holders or people who were charged"
- },
- {
-  "claim_on_other_domain": false,
-  "claim_url": "https://rg2-claims-portal-krave-review.azurewebsites.net/claims/direct",
-  "claim_urls": {
-   "claimdepot": "https://rg2-claims-portal-krave-review.azurewebsites.net/claims/direct"
-  },
-  "class_period": {
-   "end": "2026-11-13",
-   "start": "2020-02-16"
-  },
-  "company": "Ashlynn Marketing Group",
-  "deadline": "2027-02-12",
-  "first_seen": "2026-12-24",
-  "id": "59d0b1e66eb7",
-  "kind": "buyers",
-  "last_verified": "2026-12-24",
-  "name": "Krave & 7-OH Kratom $13.15 Million settlement",
-  "notice_id_required": "varies",
-  "official_site": "unknown",
-  "payout": "Pro rata cash payment or reimbursement",
-  "payout_max": null,
-  "proof_required": "varies",
-  "source_urls": [
-   "https://www.claimdepot.com/settlements/krave-kratom-settlement"
-  ],
-  "states": [
-   "US"
-  ],
-  "url_disagreement": false,
-  "who_qualifies": "People who bought the product or service"
  },
  {
   "claim_on_other_domain": false,
