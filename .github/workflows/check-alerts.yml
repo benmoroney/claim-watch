@@ -1,0 +1,14 @@
+name: check-alerts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scanner/alerts.py", "tools/check_alerts.py", ".github/workflows/check-alerts.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m tools.check_alerts

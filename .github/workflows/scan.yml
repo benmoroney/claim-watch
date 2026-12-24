@@ -1,0 +1,69 @@
+name: scan
+on:
+  schedule:
+    - cron: "23 * * * *" # off the top of the hour, when GitHub is busiest
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scanner/**", "site/**", ".github/workflows/scan.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      public: ${{ steps.repo.outputs.public }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: scanner-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: scanner-
+      - id: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY" --jq '"public=" + (.private | not | tostring)' >> "$GITHUB_OUTPUT"
+      - run: python3 -m unittest discover -s tests && node --test tests/match.test.mjs
+      - name: Scan
+        env:
+          # Alerts start when the repo is public. Override the topic with a repository variable.
+          NTFY_TOPIC: ${{ steps.repo.outputs.public == 'true' && (vars.NTFY_TOPIC || 'claim-watch-us-4t9k') || '' }}
+          NTFY_OPS_TOPIC: ${{ secrets.NTFY_OPS_TOPIC }}
+          SITE_OWNER: ${{ github.repository_owner }}
+        run: SITE_URL="https://$SITE_OWNER.github.io/${GITHUB_REPOSITORY#*/}/" python3 -m scanner
+      - name: Commit changed data
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name "claim-watch bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update settlement data"
+          git pull --rebase
+          git push
+      - name: Build site
+        run: |
+          mkdir -p _site && cp -r site/. _site/ && mkdir -p _site/data
+          cp data/settlements.json .cache/status.json _site/data/
+      - if: steps.repo.outputs.public == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: scan
+    if: needs.scan.outputs.public == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

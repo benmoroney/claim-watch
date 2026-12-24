@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self' https://api.xposedornot.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Answer four quick questions to see open US class action settlements that may fit you. Free, no account.">
+<title>Claim Watch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2316305c'/%3E%3Cpath d='M3 8.5l3.2 3.2L13 5' fill='none' stroke='%23ffe066' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="widget">
+  <header>
+    <h1>Claim Watch</h1>
+    <button type="button" class="head-button" id="edit" hidden>Edit answers</button>
+    <div class="progress" id="progress" role="img" hidden><i></i><i></i><i></i><i></i></div>
+  </header>
+  <noscript><p class="warn">Claim Watch needs JavaScript to show the list and keep your answers on this device.</p></noscript>
+  <div id="stale" class="warn" role="alert" hidden></div>
+  <div id="nosave" class="warn" hidden>This browser is not letting the page save. Your answers will be lost when you close it.</div>
+
+  <main id="stage">
+    <section class="slide" data-slide="start" hidden>
+      <h2 tabindex="-1">See which settlements you could claim</h2>
+      <p id="count" class="big-text">Checking open settlements.</p>
+      <p>Four quick questions. Your answers stay in this browser.</p>
+      <div class="stack"><button type="button" class="primary wide" data-go="states">Start</button>
+      <button type="button" class="quiet wide" data-go="results" data-tab="all">Skip to the full list</button></div>
+    </section>
+
+    <section class="slide" data-slide="states" hidden>
+      <h2 tabindex="-1">Where have you lived?</h2>
+      <p class="hint" id="states-said">Tap every state that applies.</p>
+      <div id="map" class="map" role="group" aria-label="States"></div>
+    </section>
+
+    <section class="slide" data-slide="companies" hidden>
+      <h2 tabindex="-1">Which have you used, bought or worked for?</h2>
+      <form id="company-form" class="add">
+        <label class="sr" for="company">Search or add a company</label>
+        <input id="company" type="search" autocomplete="off" maxlength="80" placeholder="Search or add your own">
+        <button type="submit" id="company-add" hidden>Add</button>
+      </form>
+      <p class="hint" id="company-hint">These have open settlements. For cars, add the model too.</p>
+      <div id="company-list" class="picks" role="group" aria-label="Companies"></div>
+    </section>
+
+    <section class="slide" data-slide="years" hidden>
+      <h2 tabindex="-1">Roughly when?</h2>
+      <p class="hint">Skip any you are unsure about.</p>
+      <div id="years"></div>
+    </section>
+
+    <section class="slide" data-slide="breaches" hidden>
+      <h2 tabindex="-1">Was your data in a breach?</h2>
+      <form id="email-form">
+        <label for="email">Your email</label>
+        <div class="add"><input id="email" type="email" autocomplete="email" maxlength="254" required><button type="submit" class="primary" id="email-go">Check it</button></div>
+        <p class="hint">This sends your email to <a href="https://xposedornot.com/privacy" target="_blank" rel="noopener noreferrer">XposedOrNot</a>, a free breach checker that says it does not log searches. Claim Watch never sees or saves it.</p>
+      </form>
+      <div id="email-result" class="result" role="status" hidden></div>
+      <form id="breach-form">
+        <label for="breach">Did any of these send you a notice?</label>
+        <div class="add"><input id="breach" type="search" autocomplete="off" maxlength="80" placeholder="Search or add your own"><button type="submit" id="breach-add" hidden>Add</button></div>
+      </form>
+      <div id="breach-list" class="picks short" role="group" aria-label="Companies that sent breach notices"></div>
+      <p class="hint more">Not sure? <a href="https://mail.google.com/mail/u/0/#search/%22notice+of+data+breach%22+OR+%22class+action+settlement%22+OR+%22settlement+administrator%22+OR+%22class+member+ID%22" target="_blank" rel="noopener noreferrer">Search your Gmail for notices</a>, or check <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">haveibeenpwned.com</a>.</p>
+    </section>
+
+    <section class="slide" data-slide="results" hidden>
+      <h2 class="sr" tabindex="-1">Your settlements</h2>
+      <div role="tablist" aria-label="Settlements" id="tabs">
+        <button role="tab" id="tab-likely" data-tab="likely" aria-controls="panel">Likely match <span></span></button>
+        <button role="tab" id="tab-maybe" data-tab="maybe" aria-controls="panel">Maybe <span></span></button>
+        <button role="tab" id="tab-all" data-tab="all" aria-controls="panel">All <span></span></button>
+        <button role="tab" id="tab-filed" data-tab="filed" aria-controls="panel">Filed <span></span></button>
+      </div>
+      <div class="filters" id="filters">
+        <label class="search" id="search-wrap"><span class="sr">Search settlements</span><input type="search" id="search" placeholder="Search by company"></label>
+        <label class="check"><input type="checkbox" id="noproof"> No proof required</label>
+        <label class="check" id="hidden-wrap"><input type="checkbox" id="showhidden"> Show ones marked "Not me"</label>
+      </div>
+      <div id="panel" role="tabpanel"></div>
+    </section>
+  </main>
+
+  <nav id="nav" aria-label="Steps" hidden>
+    <button type="button" id="back">Back</button>
+    <span id="place" aria-live="polite"></span>
+    <button type="button" class="primary" id="next">Next</button>
+  </nav>
+</div>
+<footer>
+  <p id="fresh"></p>
+  <p id="alerts" hidden></p>
+  <p>Not legal advice. Claim forms are usually signed under penalty of perjury, so file only if you fit the official definition. Filing is free. Never pay anyone to file for you.</p>
+  <p>Facts come from Top Class Actions and ClaimDepot and can be wrong or out of date. The official settlement site always wins.</p>
+  <p class="data-actions"><button type="button" class="quiet" id="export">Export my data</button> <button type="button" class="quiet danger" id="delete">Delete my data</button></p>
+</footer>
+
+<dialog id="filed-dialog" aria-labelledby="filed-h">
+  <form id="filed-form" method="dialog">
+    <h2 id="filed-h">Mark filed</h2>
+    <p id="filed-name"></p>
+    <label>Date filed<input type="date" id="filed-date" required></label>
+    <label>Confirmation number<input id="filed-conf" maxlength="80" autocomplete="off"></label>
+    <label>Expected payout in dollars<input id="filed-pay" inputmode="decimal" pattern="[0-9,]*(\.[0-9]{1,2})?" maxlength="12" autocomplete="off" title="A dollar amount, such as 45 or 45.50"></label>
+    <p class="hint">Do not enter Social Security or bank numbers here.</p>
+    <div class="actions"><button type="submit" class="primary" value="save">Save</button><button type="button" class="quiet" id="filed-cancel">Cancel</button></div>
+  </form>
+</dialog>
+<dialog id="delete-dialog" aria-labelledby="delete-h">
+  <form method="dialog">
+    <h2 id="delete-h">Delete your data?</h2>
+    <p>This removes your answers, filed claims and "Not me" choices from this browser. It cannot be undone.</p>
+    <div class="actions"><button type="submit" class="primary danger" value="delete">Delete my data</button><button type="submit" class="quiet" value="keep">Keep it</button></div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status" hidden><span></span><button type="button" class="quiet">Undo</button></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
