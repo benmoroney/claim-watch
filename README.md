@@ -11,7 +11,7 @@ signed under penalty of perjury, so file only if you fit the official definition
 
 ## How it works
 
-- `scanner/` runs every hour on GitHub Actions and writes `data/settlements.json`.
+- `scanner/` runs about once an hour on GitHub Actions and writes `data/settlements.json`.
   It uses only the Python standard library.
 - `site/` is a static page on GitHub Pages that reads that file. Answers and filed
   claims stay in the visitor's browser.

@@ -1,7 +1,9 @@
 name: scan
 on:
   schedule:
-    - cron: "23 * * * *" # off the top of the hour, when GitHub is busiest
+    # GitHub can delay or drop scheduled runs, so there are four chances an hour, all off
+    # the top of the hour. The "recent" job ends a run early if a scan ran within the hour.
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,7 +13,29 @@ permissions:
 concurrency:
   group: scan
 jobs:
+  recent:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            since=$(date -u -d '55 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+            # A run that skipped has no "Scan" step, so only real scans count.
+            for id in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/scan.yml/runs?status=success&created=>$since" --jq '.workflow_runs[].id'); do
+              gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" --jq '.jobs[] | select(.name == "scan" and .conclusion == "success") | .id' | grep -q . && skip=true
+            done
+          fi
+          echo "skip=$skip" | tee -a "$GITHUB_OUTPUT"
   scan:
+    needs: recent
+    if: needs.recent.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
@@ -56,7 +80,7 @@ jobs:
           path: _site
   deploy:
     needs: scan
-    if: needs.scan.outputs.public == 'true'
+    if: needs.scan.result == 'success' && needs.scan.outputs.public == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
