@@ -21,6 +21,28 @@
   "states": "unknown",
   "who_qualifies": "People whose information was involved in the data incident"
  },
+ "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/": {
+  "claim_url": "https://www.kravekratomsettlement.com/claims_filing.html",
+  "class_period": {
+   "end": "2026-11-13",
+   "start": "2020-02-16"
+  },
+  "company": "Ashlynn Marketing Group",
+  "deadline": "2027-02-12",
+  "first_seen": "2026-12-24",
+  "kind": "buyers",
+  "last_verified": "2026-12-24",
+  "name": "$8.9M Krave kratom settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.kravekratomsettlement.com/index.html",
+  "payout": "Up to $1,000",
+  "payout_max": 1000.0,
+  "proof_required": "yes",
+  "source": "topclassactions",
+  "source_url": "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/",
+  "states": "unknown",
+  "who_qualifies": "People who bought the product or service"
+ },
  "https://topclassactions.com/lawsuit-settlements/baltimore-medical-system-data-breach-class-action-settlement/": {
   "claim_url": "https://forms.bmsdataincidentsettlement.com/efiling/fr/tform/baltimoremedicalsysteminc_claimform/new?form-version=1&fr-wizard-page=section-1",
   "class_period": "unknown",

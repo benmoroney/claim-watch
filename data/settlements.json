@@ -3900,6 +3900,35 @@
  },
  {
   "claim_on_other_domain": false,
+  "claim_url": "https://www.kravekratomsettlement.com/claims_filing.html",
+  "claim_urls": {
+   "topclassactions": "https://www.kravekratomsettlement.com/claims_filing.html"
+  },
+  "class_period": {
+   "end": "2026-11-13",
+   "start": "2020-02-16"
+  },
+  "company": "Ashlynn Marketing Group",
+  "deadline": "2027-02-12",
+  "first_seen": "2026-12-24",
+  "id": "823418d214e8",
+  "kind": "buyers",
+  "last_verified": "2026-12-24",
+  "name": "$8.9M Krave kratom settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.kravekratomsettlement.com/index.html",
+  "payout": "Up to $1,000",
+  "payout_max": 1000.0,
+  "proof_required": "yes",
+  "source_urls": [
+   "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "People who bought the product or service"
+ },
+ {
+  "claim_on_other_domain": false,
   "claim_url": "https://www.essexsettlement.com/Login",
   "claim_urls": {
    "claimdepot": "https://www.essexsettlement.com/Login"
