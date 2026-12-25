@@ -971,6 +971,37 @@
  },
  {
   "claim_on_other_domain": false,
+  "claim_url": "https://www.californiamattresspricingsettlement.com/submit-claim",
+  "claim_urls": {
+   "claimdepot": "https://www.californiamattresspricingsettlement.com/submit-claim"
+  },
+  "class_period": {
+   "end": "2026-08-28",
+   "start": "2021-07-29"
+  },
+  "company": "Puffy",
+  "deadline": "2027-01-05",
+  "first_seen": "2026-12-25",
+  "id": "7195418269b5",
+  "kind": "buyers",
+  "last_verified": "2026-12-25",
+  "name": "Puffy Mattress Deceptive Pricing settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://www.californiamattresspricingsettlement.com/",
+  "payout": "$110",
+  "payout_max": 110.0,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/california-mattress-pricing-settlement"
+  ],
+  "states": [
+   "CA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "People who bought the product or service"
+ },
+ {
+  "claim_on_other_domain": false,
   "claim_url": "https://epoasettlementtui.com/form/payment",
   "claim_urls": {
    "claimdepot": "https://epoasettlementtui.com/form/payment"
@@ -4203,6 +4234,32 @@
   "who_qualifies": "People who bought the product or service"
  },
  {
+  "claim_on_other_domain": true,
+  "claim_url": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs",
+  "claim_urls": {
+   "claimdepot": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs"
+  },
+  "class_period": "unknown",
+  "company": "New Mexico Department of Workforce Solutions",
+  "deadline": "2027-02-21",
+  "first_seen": "2026-12-25",
+  "id": "59cec5cee6eb",
+  "kind": "account",
+  "last_verified": "2026-12-25",
+  "name": "New Mexico DWS Unemployment Overpayment Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.nmpovertylaw.org/ui/",
+  "payout": "Forgiveness and refund of overpayments",
+  "payout_max": null,
+  "proof_required": "no",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/nmdws-overpayment-settlement"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
   "claim_on_other_domain": false,
   "claim_url": "https://forms.lanetaxforeclosuresettlement.com/efiling/fr/eform/lynchvlane_claimform/new?form-version=1&fr-wizard-page=section-1",
   "claim_urls": {
@@ -4576,6 +4633,37 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "Current or former workers or applicants"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://www.cortinasdepreciationsettlement.com/Login",
+  "claim_urls": {
+   "claimdepot": "https://www.cortinasdepreciationsettlement.com/Login"
+  },
+  "class_period": {
+   "end": "2025-05-05",
+   "start": "2020-05-25"
+  },
+  "company": "Meridian Security Insurance",
+  "deadline": "2027-03-17",
+  "first_seen": "2026-12-25",
+  "id": "54ddcd41c82e",
+  "kind": "account",
+  "last_verified": "2026-12-25",
+  "name": "Liberty Mutual and Safeco Texas settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://www.cortinasdepreciationsettlement.com/",
+  "payout": "$25-$500 or 51.5% of unpaid nonmaterial depreciation plus 4.875% interest",
+  "payout_max": 500.0,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/cortinas-depreciation-settlement"
+  ],
+  "states": [
+   "TX"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "Customers, account holders or people who were charged"
  },
  {
   "claim_on_other_domain": false,
@@ -5624,6 +5712,35 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "People who received the calls or texts"
+ },
+ {
+  "claim_on_other_domain": true,
+  "claim_url": "https://www.chrysler.com/webselfservice/fcanorth/VinInputForm.jsp",
+  "claim_urls": {
+   "claimdepot": "https://www.chrysler.com/webselfservice/fcanorth/VinInputForm.jsp"
+  },
+  "class_period": {
+   "end": "2018-12-29",
+   "start": "2017-04-01"
+  },
+  "company": "FCA US",
+  "deadline": "unknown",
+  "first_seen": "2026-12-25",
+  "id": "b2848f969385",
+  "kind": "vehicle",
+  "last_verified": "2026-12-25",
+  "name": "Ram Truck Brake Defects settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://fcarambrakesettlement.com/",
+  "payout": "Varies",
+  "payout_max": null,
+  "proof_required": "yes",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/fca-ram-brake-settlement"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "Owners or lessees of the vehicles"
  },
  {
   "claim_on_other_domain": false,

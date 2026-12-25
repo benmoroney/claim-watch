@@ -2018,6 +2018,30 @@
   ],
   "who_qualifies": "People who bought the product or service"
  },
+ "https://www.claimdepot.com/settlements/california-mattress-pricing-settlement": {
+  "claim_url": "https://www.californiamattresspricingsettlement.com/submit-claim",
+  "class_period": {
+   "end": "2026-08-28",
+   "start": "2021-07-29"
+  },
+  "company": "Puffy",
+  "deadline": "2027-01-05",
+  "first_seen": "2026-12-25",
+  "kind": "buyers",
+  "last_verified": "2026-12-25",
+  "name": "Puffy Mattress Deceptive Pricing settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://www.californiamattresspricingsettlement.com/",
+  "payout": "$110",
+  "payout_max": 110.0,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/california-mattress-pricing-settlement",
+  "states": [
+   "CA"
+  ],
+  "who_qualifies": "People who bought the product or service"
+ },
  "https://www.claimdepot.com/settlements/cambly-settlement-administration": {
   "claim_url": "https://camblysettlementadministration.com/",
   "class_period": {
@@ -2292,6 +2316,30 @@
   "source": "claimdepot",
   "source_url": "https://www.claimdepot.com/settlements/cooper-overdraft-settlement",
   "states": "unknown",
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ "https://www.claimdepot.com/settlements/cortinas-depreciation-settlement": {
+  "claim_url": "https://www.cortinasdepreciationsettlement.com/Login",
+  "class_period": {
+   "end": "2025-05-05",
+   "start": "2020-05-25"
+  },
+  "company": "Meridian Security Insurance",
+  "deadline": "2027-03-17",
+  "first_seen": "2026-12-25",
+  "kind": "account",
+  "last_verified": "2026-12-25",
+  "name": "Liberty Mutual and Safeco Texas settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://www.cortinasdepreciationsettlement.com/",
+  "payout": "$25-$500 or 51.5% of unpaid nonmaterial depreciation plus 4.875% interest",
+  "payout_max": 500.0,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/cortinas-depreciation-settlement",
+  "states": [
+   "TX"
+  ],
   "who_qualifies": "Customers, account holders or people who were charged"
  },
  "https://www.claimdepot.com/settlements/costa-sunglass-litigation": {
@@ -2820,6 +2868,28 @@
   "source_url": "https://www.claimdepot.com/settlements/essex-settlement",
   "states": "unknown",
   "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ "https://www.claimdepot.com/settlements/fca-ram-brake-settlement": {
+  "claim_url": "https://www.chrysler.com/webselfservice/fcanorth/VinInputForm.jsp",
+  "class_period": {
+   "end": "2018-12-29",
+   "start": "2017-04-01"
+  },
+  "company": "FCA US",
+  "deadline": "unknown",
+  "first_seen": "2026-12-25",
+  "kind": "vehicle",
+  "last_verified": "2026-12-25",
+  "name": "Ram Truck Brake Defects settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://fcarambrakesettlement.com/",
+  "payout": "Varies",
+  "payout_max": null,
+  "proof_required": "yes",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/fca-ram-brake-settlement",
+  "states": "unknown",
+  "who_qualifies": "Owners or lessees of the vehicles"
  },
  "https://www.claimdepot.com/settlements/fd-pricing-settlement": {
   "claim_url": "https://www.fdpricingsettlement.com/claim",
@@ -4266,6 +4336,25 @@
   "proof_required": "yes",
   "source": "claimdepot",
   "source_url": "https://www.claimdepot.com/settlements/ncaa-tennis-prize-money-class-action",
+  "states": "unknown",
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ "https://www.claimdepot.com/settlements/nmdws-overpayment-settlement": {
+  "claim_url": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs",
+  "class_period": "unknown",
+  "company": "New Mexico Department of Workforce Solutions",
+  "deadline": "2027-02-21",
+  "first_seen": "2026-12-25",
+  "kind": "account",
+  "last_verified": "2026-12-25",
+  "name": "New Mexico DWS Unemployment Overpayment Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.nmpovertylaw.org/ui/",
+  "payout": "Forgiveness and refund of overpayments",
+  "payout_max": null,
+  "proof_required": "no",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/nmdws-overpayment-settlement",
   "states": "unknown",
   "who_qualifies": "Customers, account holders or people who were charged"
  },
