@@ -1,7 +1,46 @@
 {
+ "last_reminder": "2026-12-26",
  "reminded": {
   "1": [],
-  "7": []
+  "7": [
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-43m-hyundai-sonata-plug-in-hybrid-battery-warranty-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-99m-mixbook-discounts-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/100m-equifax-fcra-violations-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/260000-sirva-relocation-data-breach-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-covenant-health-data-breach-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/32m-goodrx-data-privacy-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5m-kelly-associates-insurance-group-data-breach-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/99m-john-deere-antitrust-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/park-dental-data-breach-class-action-settlement/",
+   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/prime-healthcare-tracking-pixels-class-action-settlement/",
+   "https://www.claimdepot.com/settlements/avondale-settlement",
+   "https://www.claimdepot.com/settlements/az-labor-force-settlement",
+   "https://www.claimdepot.com/settlements/bauer-security-incident",
+   "https://www.claimdepot.com/settlements/cardiology-data-incident",
+   "https://www.claimdepot.com/settlements/chimienti-data-settlement",
+   "https://www.claimdepot.com/settlements/covenant-health-data-settlement",
+   "https://www.claimdepot.com/settlements/deere-repair-settlement",
+   "https://www.claimdepot.com/settlements/eeoc-tci-settlement",
+   "https://www.claimdepot.com/settlements/equifax-fair-credit-reporting-settlement",
+   "https://www.claimdepot.com/settlements/goodrx-privacy-settlement",
+   "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement",
+   "https://www.claimdepot.com/settlements/health-port-pit-settlement-pa",
+   "https://www.claimdepot.com/settlements/howard-and-co-data-incident",
+   "https://www.claimdepot.com/settlements/hv-battery-repair-settlement",
+   "https://www.claimdepot.com/settlements/kelly-benefits-settlement",
+   "https://www.claimdepot.com/settlements/marqeta-securities-settlement",
+   "https://www.claimdepot.com/settlements/mb-pricing-settlement",
+   "https://www.claimdepot.com/settlements/mdmc-pixel-settlement",
+   "https://www.claimdepot.com/settlements/napco-securities-settlement",
+   "https://www.claimdepot.com/settlements/park-dental-data-security-settlement",
+   "https://www.claimdepot.com/settlements/ph-settlement",
+   "https://www.claimdepot.com/settlements/roseland-data-settlement",
+   "https://www.claimdepot.com/settlements/sirva-data-settlement",
+   "https://www.claimdepot.com/settlements/spal-data-incident",
+   "https://www.claimdepot.com/settlements/tennessee-mariner-restitution",
+   "https://www.claimdepot.com/settlements/tlc-suspension-claims",
+   "https://www.claimdepot.com/settlements/western-union-remission-phase-3"
+  ]
  },
  "seen": [
   "https://topclassactions.com/lawsuit-settlements/5m-disa-global-solutions-data-breach-class-action-settlement/",
@@ -253,6 +292,7 @@
   "https://www.claimdepot.com/settlements/tenet-pixel-settlement",
   "https://www.claimdepot.com/settlements/tennessee-mariner-restitution",
   "https://www.claimdepot.com/settlements/tlc-suspension-claims",
+  "https://www.claimdepot.com/settlements/toyota-airbag-control-units",
   "https://www.claimdepot.com/settlements/toyota-connector-settlement",
   "https://www.claimdepot.com/settlements/tpt-round-10-settlement",
   "https://www.claimdepot.com/settlements/travis-county-pip-settlement",
@@ -268,7 +308,8 @@
   "https://www.claimdepot.com/settlements/whsq-settlement",
   "https://www.claimdepot.com/settlements/wmg-data-settlement",
   "https://www.claimdepot.com/settlements/woodloch-settlement",
-  "https://www.claimdepot.com/settlements/yuma-settlement"
+  "https://www.claimdepot.com/settlements/yuma-settlement",
+  "https://www.claimdepot.com/settlements/zonolite-attic-insulation-how-to-claim-award"
  ],
- "started": false
+ "started": true
 }

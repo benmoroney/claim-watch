@@ -5253,7 +5253,7 @@
   "deadline": "2026-12-28",
   "first_seen": "2026-12-25",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2026-12-26",
   "name": "NYC Taxi & Limousine Commission $140M Settlement",
   "notice_id_required": "varies",
   "official_site": "https://www.tlcsuspensionclaims.com/",
@@ -5264,6 +5264,27 @@
   "source_url": "https://www.claimdepot.com/settlements/tlc-suspension-claims",
   "states": "unknown",
   "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ "https://www.claimdepot.com/settlements/toyota-airbag-control-units": {
+  "claim_url": "https://www.airbagcontrolunitsettlement.com/DynamicForms2/6655/Form/82f55fba-6714-4652-9fff-7d8312ab05d9",
+  "class_period": "unknown",
+  "company": "Toyota Airbag Control Unit",
+  "deadline": "2028-12-11",
+  "first_seen": "2026-12-26",
+  "kind": "vehicle",
+  "last_verified": "2026-12-26",
+  "name": "Toyota Airbag Control Unit Settlement: Payout & Dates",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.airbagcontrolunitsettlement.com/",
+  "payout": "Reimbursements & cash up to $250",
+  "payout_max": 250.0,
+  "proof_required": "yes",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/toyota-airbag-control-units",
+  "states": [
+   "US"
+  ],
+  "who_qualifies": "Owners or lessees of the vehicles"
  },
  "https://www.claimdepot.com/settlements/toyota-connector-settlement": {
   "claim_url": "https://toyotaconnectorsettlement.com/Login",
@@ -5611,5 +5632,24 @@
   "source_url": "https://www.claimdepot.com/settlements/yuma-settlement",
   "states": "unknown",
   "who_qualifies": "People whose information was involved in the data incident"
+ },
+ "https://www.claimdepot.com/settlements/zonolite-attic-insulation-how-to-claim-award": {
+  "claim_url": "https://www.zonoliteatticinsulation.com/S/Online-Claim-Form",
+  "class_period": "unknown",
+  "company": "Zonolite Attic Insulation",
+  "deadline": "2034-02-03",
+  "first_seen": "2026-12-26",
+  "kind": "unknown",
+  "last_verified": "2026-12-26",
+  "name": "Zonolite Attic Insulation Trust: How to Claim an Award",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.zonoliteatticinsulation.com/Hm1.aspx",
+  "payout": "$1,650 - $4,934.72",
+  "payout_max": 4934.72,
+  "proof_required": "yes",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/zonolite-attic-insulation-how-to-claim-award",
+  "states": "unknown",
+  "who_qualifies": "unknown"
  }
 }
