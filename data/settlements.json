@@ -310,7 +310,7 @@
   "first_seen": "2026-12-25",
   "id": "b270cacbb679",
   "kind": "account",
-  "last_verified": "2026-12-27",
+  "last_verified": "2026-12-28",
   "name": "NYC Taxi & Limousine Commission $140M Settlement",
   "notice_id_required": "varies",
   "official_site": "https://www.tlcsuspensionclaims.com/",
@@ -4263,6 +4263,37 @@
   "who_qualifies": "People who bought the product or service"
  },
  {
+  "claim_on_other_domain": false,
+  "claim_url": "https://www.tcssettlementca.com/Login",
+  "claim_urls": {
+   "claimdepot": "https://www.tcssettlementca.com/Login"
+  },
+  "class_period": {
+   "end": "2026-11-17",
+   "start": "2020-09-17"
+  },
+  "company": "Container Store",
+  "deadline": "2027-02-20",
+  "first_seen": "2026-12-28",
+  "id": "ff868a741e4e",
+  "kind": "buyers",
+  "last_verified": "2026-12-28",
+  "name": "The Container Store $720,000 Accessibility Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.tcssettlementca.com/",
+  "payout": "Up to $12,000",
+  "payout_max": 12000.0,
+  "proof_required": "yes",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/tcs-settlement-ca"
+  ],
+  "states": [
+   "CA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "People who bought the product or service"
+ },
+ {
   "claim_on_other_domain": true,
   "claim_url": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs",
   "claim_urls": {
@@ -4450,6 +4481,64 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://cashadvancefeesettlement.com/claim/login",
+  "claim_urls": {
+   "claimdepot": "https://cashadvancefeesettlement.com/claim/login"
+  },
+  "class_period": {
+   "end": "2026-11-19",
+   "start": "2019-05-23"
+  },
+  "company": "Capital One",
+  "deadline": "2027-03-04",
+  "first_seen": "2026-12-28",
+  "id": "32dafc698a6f",
+  "kind": "account",
+  "last_verified": "2026-12-28",
+  "name": "Capital One $18.5M Cash Advance Fees settlement",
+  "notice_id_required": "yes",
+  "official_site": "https://cashadvancefeesettlement.com/",
+  "payout": "Pro rata payment",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/cash-advance-fee-settlement"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://www.strategicclaims.net/case/csdisco/form",
+  "claim_urls": {
+   "claimdepot": "https://www.strategicclaims.net/case/csdisco/form"
+  },
+  "class_period": {
+   "end": "2022-08-11",
+   "start": "2021-09-03"
+  },
+  "company": "CS Disco",
+  "deadline": "2027-03-08",
+  "first_seen": "2026-12-28",
+  "id": "31c01f875da9",
+  "kind": "investors",
+  "last_verified": "2026-12-28",
+  "name": "CS Disco $11.5 Million Securities settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.strategicclaims.net/case/csdisco/",
+  "payout": "Estimated $0.37 per share",
+  "payout_max": 0.37,
+  "proof_required": "yes",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/cs-disco"
+  ],
+  "states": "unknown",
+  "url_disagreement": false,
+  "who_qualifies": "People who held or traded the securities"
  },
  {
   "claim_on_other_domain": false,

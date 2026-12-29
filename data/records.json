@@ -2087,6 +2087,28 @@
   ],
   "who_qualifies": "People whose information was involved in the data incident"
  },
+ "https://www.claimdepot.com/settlements/cash-advance-fee-settlement": {
+  "claim_url": "https://cashadvancefeesettlement.com/claim/login",
+  "class_period": {
+   "end": "2026-11-19",
+   "start": "2019-05-23"
+  },
+  "company": "Capital One",
+  "deadline": "2027-03-04",
+  "first_seen": "2026-12-28",
+  "kind": "account",
+  "last_verified": "2026-12-28",
+  "name": "Capital One $18.5M Cash Advance Fees settlement",
+  "notice_id_required": "yes",
+  "official_site": "https://cashadvancefeesettlement.com/",
+  "payout": "Pro rata payment",
+  "payout_max": null,
+  "proof_required": "unknown",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/cash-advance-fee-settlement",
+  "states": "unknown",
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
  "https://www.claimdepot.com/settlements/certainteed-organic-shingles": {
   "claim_url": "http://certainteedshinglesettlement.com/completingform.cfm",
   "class_period": "unknown",
@@ -2445,6 +2467,28 @@
   "source_url": "https://www.claimdepot.com/settlements/cruise-refund-settlement",
   "states": "unknown",
   "who_qualifies": "People who bought the product or service"
+ },
+ "https://www.claimdepot.com/settlements/cs-disco": {
+  "claim_url": "https://www.strategicclaims.net/case/csdisco/form",
+  "class_period": {
+   "end": "2022-08-11",
+   "start": "2021-09-03"
+  },
+  "company": "CS Disco",
+  "deadline": "2027-03-08",
+  "first_seen": "2026-12-28",
+  "kind": "investors",
+  "last_verified": "2026-12-28",
+  "name": "CS Disco $11.5 Million Securities settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.strategicclaims.net/case/csdisco/",
+  "payout": "Estimated $0.37 per share",
+  "payout_max": 0.37,
+  "proof_required": "yes",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/cs-disco",
+  "states": "unknown",
+  "who_qualifies": "People who held or traded the securities"
  },
  "https://www.claimdepot.com/settlements/dc-subscription-settlement": {
   "claim_url": "https://www.dcsubscriptionsettlement.com/claim/login",
@@ -5195,6 +5239,30 @@
   "states": "unknown",
   "who_qualifies": "Customers, account holders or people who were charged"
  },
+ "https://www.claimdepot.com/settlements/tcs-settlement-ca": {
+  "claim_url": "https://www.tcssettlementca.com/Login",
+  "class_period": {
+   "end": "2026-11-17",
+   "start": "2020-09-17"
+  },
+  "company": "Container Store",
+  "deadline": "2027-02-20",
+  "first_seen": "2026-12-28",
+  "kind": "buyers",
+  "last_verified": "2026-12-28",
+  "name": "The Container Store $720,000 Accessibility Settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.tcssettlementca.com/",
+  "payout": "Up to $12,000",
+  "payout_max": 12000.0,
+  "proof_required": "yes",
+  "source": "claimdepot",
+  "source_url": "https://www.claimdepot.com/settlements/tcs-settlement-ca",
+  "states": [
+   "CA"
+  ],
+  "who_qualifies": "People who bought the product or service"
+ },
  "https://www.claimdepot.com/settlements/tea-class-action": {
   "claim_url": "https://www.teaclassaction.com/claim",
   "class_period": {
@@ -5275,7 +5343,7 @@
   "deadline": "2026-12-28",
   "first_seen": "2026-12-25",
   "kind": "account",
-  "last_verified": "2026-12-27",
+  "last_verified": "2026-12-28",
   "name": "NYC Taxi & Limousine Commission $140M Settlement",
   "notice_id_required": "varies",
   "official_site": "https://www.tlcsuspensionclaims.com/",
