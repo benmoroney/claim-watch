@@ -1,92 +1,6 @@
 [
  {
   "claim_on_other_domain": false,
-  "claim_url": "https://sirvadatasettlement.com/form/claim",
-  "claim_urls": {
-   "claimdepot": "https://sirvadatasettlement.com/form/claim",
-   "topclassactions": "https://sirvadatasettlement.com/form/claim"
-  },
-  "class_period": "unknown",
-  "company": "Sirva Relocation",
-  "deadline": "2026-12-29",
-  "first_seen": "2026-12-23",
-  "id": "555ea1b5f62b",
-  "kind": "breach",
-  "last_verified": "2026-12-29",
-  "name": "$260,000 Sirva Relocation data breach settlement",
-  "notice_id_required": "varies",
-  "official_site": "http://sirvadatasettlement.com/",
-  "payout": "Estimated $10 or $50 cash payment and up to $4,000 in documented losses",
-  "payout_max": 4000.0,
-  "proof_required": "varies",
-  "source_urls": [
-   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/260000-sirva-relocation-data-breach-class-action-settlement/",
-   "https://www.claimdepot.com/settlements/sirva-data-settlement"
-  ],
-  "states": "unknown",
-  "url_disagreement": false,
-  "who_qualifies": "People whose information was involved in the data incident"
- },
- {
-  "claim_on_other_domain": false,
-  "claim_url": "https://goodrxprivacysettlement.com/file-not-noticed",
-  "claim_urls": {
-   "claimdepot": "https://goodrxprivacysettlement.com/file-not-noticed",
-   "topclassactions": "https://goodrxprivacysettlement.com/file-not-noticed"
-  },
-  "class_period": "unknown",
-  "company": "GoodRx Holdings",
-  "deadline": "2026-12-29",
-  "first_seen": "2026-12-23",
-  "id": "1508f3f26672",
-  "kind": "visitors",
-  "last_verified": "2026-12-29",
-  "name": "$32M GoodRx data privacy settlement",
-  "notice_id_required": "unknown",
-  "official_site": "http://goodrxprivacysettlement.com/",
-  "payout": "Pro rata payment",
-  "payout_max": null,
-  "proof_required": "no",
-  "source_urls": [
-   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/32m-goodrx-data-privacy-class-action-settlement/",
-   "https://www.claimdepot.com/settlements/goodrx-privacy-settlement"
-  ],
-  "states": [
-   "US"
-  ],
-  "url_disagreement": false,
-  "who_qualifies": "People who used the site, app or service"
- },
- {
-  "claim_on_other_domain": false,
-  "claim_url": "https://forms.cardiologydataincident.com/efiling/fr/eform/cardiologydataincident_claimform/new?form-version=1&fr-wizard-page=section-1",
-  "claim_urls": {
-   "claimdepot": "https://forms.cardiologydataincident.com/efiling/fr/eform/cardiologydataincident_claimform/new?form-version=1&fr-wizard-page=section-1"
-  },
-  "class_period": "unknown",
-  "company": "Cardiology Associates of Mobile",
-  "deadline": "2026-12-29",
-  "first_seen": "2026-12-23",
-  "id": "9ff4ade4c0cb",
-  "kind": "breach",
-  "last_verified": "2026-12-29",
-  "name": "Cardiology Associates of Mobile $1.25M Data Breach Settlement",
-  "notice_id_required": "varies",
-  "official_site": "https://www.cardiologydataincident.com/",
-  "payout": "Varies",
-  "payout_max": null,
-  "proof_required": "varies",
-  "source_urls": [
-   "https://www.claimdepot.com/settlements/cardiology-data-incident"
-  ],
-  "states": [
-   "US"
-  ],
-  "url_disagreement": false,
-  "who_qualifies": "People whose information was involved in the data incident"
- },
- {
-  "claim_on_other_domain": false,
   "claim_url": "https://www.tennesseemarinerrestitution.com/",
   "claim_urls": {
    "claimdepot": "https://www.tennesseemarinerrestitution.com/"
@@ -655,7 +569,7 @@
   "first_seen": "2026-12-23",
   "id": "804d5b2c5c1d",
   "kind": "breach",
-  "last_verified": "2026-12-29",
+  "last_verified": "2026-12-30",
   "name": "$3.9M Arcare data breach settlement",
   "notice_id_required": "varies",
   "official_site": "http://arcaredatasettlement.com/",
@@ -716,7 +630,7 @@
   "first_seen": "2026-12-23",
   "id": "e160c4d545ed",
   "kind": "employees",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-30",
   "name": "Bank of America $4.28M Unpaid Vacation Time Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://unusedvacationsettlement.com/",
@@ -746,7 +660,7 @@
   "first_seen": "2026-12-23",
   "id": "e309472634c3",
   "kind": "investors",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-30",
   "name": "FTAC II, Paysafe Merger $59.5M settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.ftaciistockholdersettlement.com/",
@@ -772,7 +686,7 @@
   "first_seen": "2026-12-23",
   "id": "4d863c58afe2",
   "kind": "breach",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-30",
   "name": "Red Coats Inc. Data Breach settlement",
   "notice_id_required": "varies",
   "official_site": "https://redcoatssettlement.com/",
@@ -801,7 +715,7 @@
   "first_seen": "2026-12-28",
   "id": "3946c63e2a04",
   "kind": "account",
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-30",
   "name": "Serta $942,500 Call Recording settlement",
   "notice_id_required": "yes",
   "official_site": "https://www.sertacipasettlement.com/en",
