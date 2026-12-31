@@ -1,37 +1,6 @@
 [
  {
   "claim_on_other_domain": false,
-  "claim_url": "https://www.tennesseemarinerrestitution.com/",
-  "claim_urls": {
-   "claimdepot": "https://www.tennesseemarinerrestitution.com/"
-  },
-  "class_period": {
-   "end": "2022-12-31",
-   "start": "2018-01-01"
-  },
-  "company": "Mariner Finance",
-  "deadline": "2026-12-30",
-  "first_seen": "2026-12-23",
-  "id": "4dfe6f43b1e6",
-  "kind": "account",
-  "last_verified": "2026-12-30",
-  "name": "Mariner Finance Tennessee Loan Add-On Settlement",
-  "notice_id_required": "unknown",
-  "official_site": "https://www.tennesseemarinerrestitution.com/",
-  "payout": "Cash payment and/or debt cancellation",
-  "payout_max": null,
-  "proof_required": "unknown",
-  "source_urls": [
-   "https://www.claimdepot.com/settlements/tennessee-mariner-restitution"
-  ],
-  "states": [
-   "TN"
-  ],
-  "url_disagreement": false,
-  "who_qualifies": "Customers, account holders or people who were charged"
- },
- {
-  "claim_on_other_domain": false,
   "claim_url": "https://www.deererepairsettlement.com/submit-claim",
   "claim_urls": {
    "claimdepot": "https://www.deererepairsettlement.com/submit-claim",
@@ -569,7 +538,7 @@
   "first_seen": "2026-12-23",
   "id": "804d5b2c5c1d",
   "kind": "breach",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "$3.9M Arcare data breach settlement",
   "notice_id_required": "varies",
   "official_site": "http://arcaredatasettlement.com/",
@@ -630,7 +599,7 @@
   "first_seen": "2026-12-23",
   "id": "e160c4d545ed",
   "kind": "employees",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "Bank of America $4.28M Unpaid Vacation Time Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://unusedvacationsettlement.com/",
@@ -660,7 +629,7 @@
   "first_seen": "2026-12-23",
   "id": "e309472634c3",
   "kind": "investors",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "FTAC II, Paysafe Merger $59.5M settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.ftaciistockholdersettlement.com/",
@@ -686,7 +655,7 @@
   "first_seen": "2026-12-23",
   "id": "4d863c58afe2",
   "kind": "breach",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "Red Coats Inc. Data Breach settlement",
   "notice_id_required": "varies",
   "official_site": "https://redcoatssettlement.com/",
@@ -715,7 +684,7 @@
   "first_seen": "2026-12-28",
   "id": "3946c63e2a04",
   "kind": "account",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "Serta $942,500 Call Recording settlement",
   "notice_id_required": "yes",
   "official_site": "https://www.sertacipasettlement.com/en",
@@ -745,7 +714,7 @@
   "first_seen": "2026-12-23",
   "id": "e2b686cbcd53",
   "kind": "account",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "name": "$2.75M Sentry Insurance underinsured motorist settlement",
   "notice_id_required": "yes",
   "official_site": "http://nmuimclasssettlement.com/",
@@ -777,7 +746,7 @@
   "first_seen": "2026-12-23",
   "id": "75a20aee5a57",
   "kind": "investors",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-31",
   "name": "Hertz Global Holdings $10 Million Securities Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.hertzsecuritiessettlement.com/",
@@ -806,7 +775,7 @@
   "first_seen": "2026-12-23",
   "id": "75748993b226",
   "kind": "account",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-31",
   "name": "Lake Regional Health System Patient Privacy Settlement",
   "notice_id_required": "yes",
   "official_site": "https://www.lakeregionalsettlement.com/",
