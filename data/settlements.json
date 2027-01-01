@@ -308,7 +308,7 @@
   "first_seen": "2026-12-23",
   "id": "9e7d0a7784ca",
   "kind": "account",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "name": "JDM Washington Street $1.74M Rent Overcharge Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://90washingtonclassaction.com/",
@@ -337,7 +337,7 @@
   "first_seen": "2026-12-23",
   "id": "6990ee5d4be0",
   "kind": "account",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "name": "Wilcac Life Insurance $10.25 Million settlement",
   "notice_id_required": "varies",
   "official_site": "https://www.lifeinsuranceterminationsettlement.com/",
@@ -2148,6 +2148,36 @@
   "who_qualifies": "People whose information was involved in the data incident"
  },
  {
+  "claim_on_other_domain": true,
+  "claim_url": "https://abprivacysettlement.pnclassaction.com/",
+  "claim_urls": {
+   "claimdepot": "https://abprivacysettlement.pnclassaction.com/",
+   "topclassactions": "https://abprivacysettlement.pnclassaction.com/"
+  },
+  "class_period": "unknown",
+  "company": "Genesys Cloud Services",
+  "deadline": "2027-01-29",
+  "first_seen": "2026-12-24",
+  "id": "378fd50be0cc",
+  "kind": "account",
+  "last_verified": "2027-01-01",
+  "name": "$2.5M Genesys data privacy settlement",
+  "notice_id_required": "unknown",
+  "official_site": "https://www.abprivacysettlement.com/",
+  "payout": "An estimated $390",
+  "payout_max": 390.0,
+  "proof_required": "no",
+  "source_urls": [
+   "https://topclassactions.com/lawsuit-settlements/2-5m-genesys-data-privacy-class-action-settlement/",
+   "https://www.claimdepot.com/settlements/ab-privacy-settlement"
+  ],
+  "states": [
+   "CA"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "Customers, account holders or people who were charged"
+ },
+ {
   "claim_on_other_domain": false,
   "claim_url": "https://www.realpagerentalsettlement.com/submit-claim",
   "claim_urls": {
@@ -2236,34 +2266,6 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "People whose information was involved in the data incident"
- },
- {
-  "claim_on_other_domain": true,
-  "claim_url": "https://abprivacysettlement.pnclassaction.com/",
-  "claim_urls": {
-   "claimdepot": "https://abprivacysettlement.pnclassaction.com/"
-  },
-  "class_period": "unknown",
-  "company": "Genesys Cloud Services",
-  "deadline": "2027-01-29",
-  "first_seen": "2026-12-24",
-  "id": "378fd50be0cc",
-  "kind": "account",
-  "last_verified": "2027-01-01",
-  "name": "Genesys Cloud Services $2.5M Privacy settlement",
-  "notice_id_required": "unknown",
-  "official_site": "https://www.abprivacysettlement.com/",
-  "payout": "$390 (estimated)",
-  "payout_max": 390.0,
-  "proof_required": "no",
-  "source_urls": [
-   "https://www.claimdepot.com/settlements/ab-privacy-settlement"
-  ],
-  "states": [
-   "CA"
-  ],
-  "url_disagreement": false,
-  "who_qualifies": "Customers, account holders or people who were charged"
  },
  {
   "claim_on_other_domain": false,
@@ -2704,7 +2706,7 @@
   "first_seen": "2026-12-24",
   "id": "35cf68e99d5d",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Central Falls Detention Facility settlement",
   "notice_id_required": "yes",
   "official_site": "https://www.detentionfacilitysettlement.com/",
@@ -2735,7 +2737,7 @@
   "first_seen": "2026-12-24",
   "id": "312cee8fea5d",
   "kind": "employees",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Gloria's Restaurant $6M Server Wage settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.gloriasflsasettlement.com/",
@@ -2826,7 +2828,7 @@
   "first_seen": "2026-12-24",
   "id": "87248d7005a0",
   "kind": "breach",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Millcreek Pediatrics Data Breach settlement",
   "notice_id_required": "varies",
   "official_site": "https://millcreekdatasettlement.com/",
@@ -2855,7 +2857,7 @@
   "first_seen": "2026-12-24",
   "id": "242f1907436d",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "NCAA $2.02M Tennis Prize Money settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.ncaatennisprizemoneyclassaction.com/",
@@ -3600,7 +3602,7 @@
   "first_seen": "2026-12-25",
   "id": "59cec5cee6eb",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "New Mexico DWS Unemployment Overpayment Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.nmpovertylaw.org/ui/",
@@ -3778,6 +3780,34 @@
   "states": "unknown",
   "url_disagreement": false,
   "who_qualifies": "People who held or traded the securities"
+ },
+ {
+  "claim_on_other_domain": false,
+  "claim_url": "https://daedongusasettlement.com/form/claim",
+  "claim_urls": {
+   "claimdepot": "https://daedongusasettlement.com/form/claim"
+  },
+  "class_period": "unknown",
+  "company": "Daedong-USA",
+  "deadline": "2027-03-01",
+  "first_seen": "2027-01-01",
+  "id": "67d743ffb55a",
+  "kind": "breach",
+  "last_verified": "2027-01-01",
+  "name": "Daedong-USA Data Breach settlement",
+  "notice_id_required": "varies",
+  "official_site": "https://daedongusasettlement.com/",
+  "payout": "Up to $5,000 plus credit monitoring",
+  "payout_max": 5000.0,
+  "proof_required": "varies",
+  "source_urls": [
+   "https://www.claimdepot.com/settlements/daedong-usa-settlement"
+  ],
+  "states": [
+   "US"
+  ],
+  "url_disagreement": false,
+  "who_qualifies": "People whose information was involved in the data incident"
  },
  {
   "claim_on_other_domain": false,
@@ -4144,7 +4174,7 @@
   "first_seen": "2026-12-25",
   "id": "54ddcd41c82e",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Liberty Mutual and Safeco Texas settlement",
   "notice_id_required": "varies",
   "official_site": "https://www.cortinasdepreciationsettlement.com/",
@@ -4680,7 +4710,7 @@
   "first_seen": "2026-12-24",
   "id": "2de229dbcc02",
   "kind": "buyers",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Breckenridge Generic Cymbalta Future Refund Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.breckenridgefuturerefundprogram.com/",
@@ -4995,7 +5025,7 @@
   "first_seen": "2026-12-25",
   "id": "1931d20f1fb7",
   "kind": "vehicle",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Dodge Grand Caravan Defect settlement",
   "notice_id_required": "unknown",
   "official_site": "https://dodgeslidingdoorlatchsettlement.com/",
@@ -5164,7 +5194,7 @@
   "first_seen": "2026-12-25",
   "id": "df739e5f90ff",
   "kind": "account",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Kaiser Permanente $50M Out-of-Network Claims Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.outofnetworkhealthclaims.com/",
@@ -5250,7 +5280,7 @@
   "first_seen": "2026-12-25",
   "id": "dbc370fa8320",
   "kind": "texts_calls",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "QuoteWizard $19M Unwanted Text Message Settlement",
   "notice_id_required": "unknown",
   "official_site": "https://quotewizardlitigation.com/",
@@ -5279,7 +5309,7 @@
   "first_seen": "2026-12-25",
   "id": "b2848f969385",
   "kind": "vehicle",
-  "last_verified": "2026-12-25",
+  "last_verified": "2027-01-01",
   "name": "Ram Truck Brake Defects settlement",
   "notice_id_required": "unknown",
   "official_site": "https://fcarambrakesettlement.com/",
