@@ -2485,7 +2485,7 @@
   "deadline": "2027-01-09",
   "first_seen": "2026-12-23",
   "kind": "investors",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-02",
   "name": "Planet Labs, dMY IV Merger $11M settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.dmyivstockholdersettlement.com/",
@@ -2603,28 +2603,6 @@
    "US"
   ],
   "who_qualifies": "People whose information was involved in the data incident"
- },
- "https://www.claimdepot.com/settlements/eeoc-tci-settlement": {
-  "claim_url": "https://eeoctcisettlement.com/form/claim",
-  "class_period": {
-   "end": "2026-06-22",
-   "start": "2020-08-01"
-  },
-  "company": "TCI of Alabama",
-  "deadline": "2027-01-01",
-  "first_seen": "2026-12-23",
-  "kind": "employees",
-  "last_verified": "2027-01-01",
-  "name": "TCI of Alabama $2.6 Million Sex Discrimination Settlement",
-  "notice_id_required": "varies",
-  "official_site": "https://eeoctcisettlement.com/",
-  "payout": "Varies",
-  "payout_max": null,
-  "proof_required": "yes",
-  "source": "claimdepot",
-  "source_url": "https://www.claimdepot.com/settlements/eeoc-tci-settlement",
-  "states": "unknown",
-  "who_qualifies": "Current or former workers or applicants"
  },
  "https://www.claimdepot.com/settlements/el-sobrante-landfill": {
   "claim_url": "https://lsclassaction.com/settlements/el-sobrante-landfill/",
@@ -5049,7 +5027,7 @@
   "deadline": "2027-01-10",
   "first_seen": "2026-12-23",
   "kind": "breach",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-02",
   "name": "Washington Gastroenterology $4.6M Data Breach Settlement",
   "notice_id_required": "varies",
   "official_site": "https://wagastrodataincidentsettlement.com/",

@@ -1,35 +1,6 @@
 [
  {
   "claim_on_other_domain": false,
-  "claim_url": "https://eeoctcisettlement.com/form/claim",
-  "claim_urls": {
-   "claimdepot": "https://eeoctcisettlement.com/form/claim"
-  },
-  "class_period": {
-   "end": "2026-06-22",
-   "start": "2020-08-01"
-  },
-  "company": "TCI of Alabama",
-  "deadline": "2027-01-01",
-  "first_seen": "2026-12-23",
-  "id": "f454c0bd8953",
-  "kind": "employees",
-  "last_verified": "2027-01-01",
-  "name": "TCI of Alabama $2.6 Million Sex Discrimination Settlement",
-  "notice_id_required": "varies",
-  "official_site": "https://eeoctcisettlement.com/",
-  "payout": "Varies",
-  "payout_max": null,
-  "proof_required": "yes",
-  "source_urls": [
-   "https://www.claimdepot.com/settlements/eeoc-tci-settlement"
-  ],
-  "states": "unknown",
-  "url_disagreement": false,
-  "who_qualifies": "Current or former workers or applicants"
- },
- {
-  "claim_on_other_domain": false,
   "claim_url": "https://www.avondalesettlement.com/Login",
   "claim_urls": {
    "claimdepot": "https://www.avondalesettlement.com/Login"
@@ -631,7 +602,7 @@
   "first_seen": "2026-12-23",
   "id": "91f9e8d59327",
   "kind": "investors",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-02",
   "name": "Planet Labs, dMY IV Merger $11M settlement",
   "notice_id_required": "unknown",
   "official_site": "https://www.dmyivstockholdersettlement.com/",
@@ -658,7 +629,7 @@
   "first_seen": "2026-12-23",
   "id": "a34662636da3",
   "kind": "breach",
-  "last_verified": "2027-01-01",
+  "last_verified": "2027-01-02",
   "name": "$4.6M Washington Gastroenterology data breach settlement",
   "notice_id_required": "varies",
   "official_site": "http://wagastrodataincidentsettlement.com/",
